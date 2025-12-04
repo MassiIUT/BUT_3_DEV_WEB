@@ -1,0 +1,24 @@
+<!-- src/app/components/product-card/product-card.html -->
+<article class="card">
+  <a class="link" [routerLink]="['/products', product().id]" aria-label="Voir le produit">
+    <img [ngSrc]="product().imageUrl" width="600" height="400" priority alt="{{ product().name }}" class="card-img"/>
+  </a>
+  <div class="card-body">
+    <div class="row">
+      <h3 class="title">
+        <a [routerLink]="['/products', product().id]">{{ product().name }}</a>
+      </h3>
+      <span class="badge" [class.ok]="product().isAvailable" [class.ko]="!product().isAvailable">
+        {{ product().isAvailable ? 'En stock' : 'Indisponible' }}
+      </span>
+    </div>
+    <p class="desc">{{ product().description }}</p>
+    <div class="row">
+      <strong>{{ product().price | currency:'EUR':'symbol':'1.2-2' }}</strong>
+      <div class="actions">
+        <a class="ghost" [routerLink]="['/products', product().id]">Détails</a>
+        <button type="button" class="danger" (click)="onRemove()" [disabled]="!canRemove()">Supprimer</button>
+      </div>
+    </div>
+  </div>
+</article>

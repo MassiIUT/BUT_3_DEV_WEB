@@ -1,0 +1,4 @@
+/* src/app/pages/products-page.component/products-page.component.css */
+.page{max-width:64rem;margin:0 auto;padding:1.5rem 1rem}
+.title{font-size:1.25rem;font-weight:600;margin:0 0 .25rem}
+.meta{color:#4b5563;font-size:.95rem;margin:0 0 1rem}

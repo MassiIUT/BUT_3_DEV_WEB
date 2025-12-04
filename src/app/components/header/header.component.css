@@ -1,0 +1,36 @@
+/* src/app/components/header/header.component.css */
+.header{
+  border-bottom:1px solid #e5e7eb;
+  color:#0b1021;
+  background:linear-gradient(120deg,#ffe9b5,#ffd1b3 55%,#ffc0cb);
+}
+.container{
+  max-width:64rem;
+  margin:0 auto;
+  padding:1rem 1.25rem 1.25rem;
+  text-align:center;
+}
+.brand{
+  font-weight:700;
+  font-size:1.25rem;
+  letter-spacing:.2px;
+  margin:0 0 .75rem;
+}
+.nav{
+  display:flex;
+  justify-content:center;
+  gap:.5rem;
+  flex-wrap:wrap;
+}
+.nav a{
+  font-size:.92rem;
+  text-decoration:none;
+  color:#0b1021;
+  padding:.45rem .8rem;
+  border-radius:.75rem;
+  border:1px solid rgba(0,0,0,.08);
+  background:rgba(255,255,255,.6);
+}
+.nav a:hover,
+.nav a.active{background:#fff;border-color:rgba(0,0,0,.15)}
+.nav a.disabled{opacity:.55;pointer-events:none}

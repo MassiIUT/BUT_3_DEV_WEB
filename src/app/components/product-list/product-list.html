@@ -1,0 +1,11 @@
+<!-- src/app/components/product-list/product-list.html -->
+<section class="container">
+  <div class="grid">
+    @for (p of products(); track p.id) {
+      <app-product-card [product]="p" (remove)="remove.emit($event)"></app-product-card>
+    }
+    @empty {
+      <p class="empty">Aucun produit.</p>
+    }
+  </div>
+</section>

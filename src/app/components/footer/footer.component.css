@@ -1,0 +1,34 @@
+/* src/app/components/footer/footer.component.css */
+.footer{
+  border-top:1px solid #e5e7eb;
+  background:linear-gradient(120deg,#ffd1b3,#ffe9b5);
+  color:#1f2937;
+}
+.wrap{
+  max-width:64rem;
+  margin:0 auto;
+  padding:1.25rem 1.25rem 0.5rem;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:1rem 2rem;
+}
+@media (min-width:768px){
+  .wrap{grid-template-columns:2fr 1fr 1.5fr}
+}
+.col h4{
+  margin:0 0 .5rem;
+  font-size:1rem;
+  font-weight:600;
+}
+.col p{margin:.25rem 0 .5rem}
+.col ul{list-style:none;margin:0;padding:0}
+.col li{margin:.25rem 0;font-size:.95rem}
+.col a{text-decoration:none;color:inherit}
+.col a:hover{text-decoration:underline}
+.bar{
+  border-top:1px solid rgba(0,0,0,.06);
+  margin-top:1rem;
+  padding:.75rem 1.25rem;
+  text-align:center;
+  font-size:.92rem;
+}

@@ -1,0 +1,21 @@
+<!-- src/app/pages/product-detail-page.component/product-detail-page.component.html -->
+<section class="page" *ngIf="product() as p">
+  <a routerLink="/products" class="back">← Retour aux produits</a>
+  <div class="card">
+    <img [ngSrc]="p.imageUrl" width="900" height="600" alt="{{ p.name }}" class="img"/>
+    <div class="body">
+      <h2 class="title">{{ p.name }}</h2>
+      <p class="muted">Catégorie : {{ p.category }}</p>
+      <p class="desc">{{ p.description }}</p>
+      <p class="price">{{ p.price | currency:'EUR' }}</p>
+      <div class="actions">
+        <button class="danger" (click)="remove()">Supprimer ce produit</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page" *ngIf="!product()">
+  <p class="muted">Produit introuvable.</p>
+  <a routerLink="/products" class="back">← Retour aux produits</a>
+</section>

@@ -1,0 +1,3 @@
+/* src/app/app.css */
+:host{display:flex;min-height:100dvh;flex-direction:column;background:#fff7ec}
+.main{flex:1 1 auto}

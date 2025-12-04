@@ -1,0 +1,5 @@
+/* src/app/components/product-card/product-card.css */
+.link{display:block}
+.actions{display:flex;gap:.5rem;align-items:center}
+.ghost{border:1px solid #e5e7eb;background:#fff;padding:.35rem .7rem;border-radius:.75rem;text-decoration:none;color:inherit}
+.ghost:hover{background:#f9fafb}
